@@ -13,7 +13,7 @@ body:
     attributes:
       label: Project / version
       description: Which repository and version or commit are you using?
-      placeholder: "e.g. OrzMusic v1.2.0 / commit abc1234"
+      placeholder: "e.g. OrzMCPlugin v1.0.31 / orzmc 2.18.1 / commit abc1234"
     validations:
       required: true
   - type: textarea
