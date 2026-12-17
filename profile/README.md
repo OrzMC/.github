@@ -48,7 +48,7 @@
 | 插件 | **PluginTemplate** | Agent 友好的可复用 Paper 插件模板（多模块 / 质量门禁 / 三平台发版） | Java 25 | MIT | [repo](https://github.com/OrzMC/PluginTemplate) |
 | 插件 | GetMeHome | `/home` 家的传送 | Java | MIT | [repo](https://github.com/OrzMC/GetMeHome) |
 | 插件 | DeathChest | 死亡掉落箱子 | Java | MIT | [repo](https://github.com/OrzMC/death-chest) |
-| 插件 | EzShops | 商店（上游 ez-plugins 分支） | Java | MIT | [repo](https://github.com/OrzMC/EzShops) |
+| 插件 | EzShops | 商店（直接用上游官方版，不再维护 fork） | Java | MIT | [repo](https://github.com/ez-plugins/EzShops) |
 | 插件 | LoginSecurity | 登录认证（上游 lenis0012 分支） | Java | Apache-2.0 | [repo](https://github.com/OrzMC/LoginSecurity) |
 | CLI/工具 | **orzmc**（OrzPythonMC） | 客户端启动 / 服务端一键部署；**唯一对外分发**的 CLI 实现 | Python | Apache-2.0 | [PyPI](https://pypi.org/project/orzmc-app/) |
 | CLI/工具 | **OrzMCBackup** | 世界优化 / 备份单仓：`spec/` 语言无关规范 + `java/`（Kotlin CLI + Maven Central 库）+ `rust/`（CLI/lib）+ `upstream/thanos`（上游只读参考） | Kotlin · Rust | Apache-2.0 | [GitHub](https://github.com/OrzMC/OrzMCBackup) · [Maven Central](https://central.sonatype.com/artifact/io.github.wangzhizhou/backup-core) |
